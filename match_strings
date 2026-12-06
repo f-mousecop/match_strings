@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+
+# SECURITY NOTE:
+# Command-line arguments are subject to expansion by the calling
+# shell before this script executes. Use single quotes to preserve
+# literal strings, or use interactive mode for unprocessed input.
+#
+# Never evaluate user-provided strings as shell commands.
+
+if [[ $# -eq 0 ]]; then
+    IFS= read -r -p "Enter first string: " string1 || exit 2
+    IFS= read -r -p "Enter second string: " string2 || exit 2
+
+# otherwise, ensure exactly two args are provided
+elif [[ $# -eq 2 ]]; then
+    string1="$1"
+    string2="$2"
+else
+    echo "Usage: ${0##*/} [<string1> <string2>]" >&2
+    exit 2
+fi
+
+# compare strings literally
+if [[ "$string1" == "$string2" ]]; then
+    echo "Match"
+    exit 0
+else
+    echo "Do NOT match"
+    exit 1
+fi
