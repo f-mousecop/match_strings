@@ -7,6 +7,7 @@ A lightweight Bash command-line util for performing literal, case-sensitive stri
 3. [Exit Codes](#exit-codes)
 4. [Usage in Other Scripts](#usage-in-other-scripts)
 5. [Security Considerations](#security-considerations)
+6. [LICENSE](#license)
 
 ---
 
@@ -175,3 +176,8 @@ fi
 
 The script compares input as literal data and doesn't evaluate user-provided strings as shell commands. However, it can't prevent shell expansions or command substitutions performed by the calling shell before execution. 
 Use single-quoted arguments or interactive mode when comparing literal strings containing special shell characters.
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
