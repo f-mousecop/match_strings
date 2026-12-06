@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-Licensed-Identifier: MIT
 
 # SECURITY NOTE:
 # Command-line arguments are subject to expansion by the calling
