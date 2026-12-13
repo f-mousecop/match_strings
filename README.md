@@ -174,9 +174,8 @@ fi
 
 ---
 
-[!IMPORTANT]
-
-## Security Considerations
+> [!IMPORTANT]
+> ## Security Considerations
 
 The script compares input as literal data and doesn't evaluate user-provided strings as shell commands. However, it can't prevent shell expansions or command substitutions performed by the calling shell before execution. 
 Use single-quoted arguments or interactive mode when comparing literal strings containing special shell characters.
